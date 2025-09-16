@@ -39,7 +39,7 @@ Combine multiple images with text guidance.
 1. Clone or download this repository to your ComfyUI custom_nodes directory:
    ```bash
    cd ComfyUI/custom_nodes
-   git clone <repository_url> ComfyUI_Reve-API
+   git clone https://github.com/lum3on/ComfyUI_Reve-API.git
    ```
 
 2. Install dependencies:
