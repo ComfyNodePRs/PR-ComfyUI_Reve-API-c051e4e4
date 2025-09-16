@@ -2,6 +2,9 @@
 
 A unified ComfyUI custom node that integrates all Reve API endpoints (Create, Edit, Remix) into a single, dynamic node with operation-specific inputs and seamless operation switching.
 
+<img width="1447" height="727" alt="image" src="https://github.com/user-attachments/assets/e2385531-c9fd-43e7-b924-dd07c66aecad" />
+
+
 ## ✅ Current Status
 
 **The Reve API is now working!** This integration has been updated with the correct API endpoints and is fully functional.
